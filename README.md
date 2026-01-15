@@ -1,2 +1,10 @@
-# My-first-
-This is my first repository in GitHub.
+# include <stdio.h>
+{
+int main
+{
+printf("Hello GitHub"/n);
+printf("I am Samiksha");
+}
+return 0;
+}
+
